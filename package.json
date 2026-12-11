@@ -1,0 +1,21 @@
+{
+    "type": "module",
+    "name": "javascript",
+    "version": "1.0.0",
+    "description": "apenas conceitos que nao sei e que quero praticar dentro desse repositório, junto com alguns programas testes",
+    "main": "array.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ArthurTaouil/javascript-learning.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/ArthurTaouil/javascript-learning/issues"
+    },
+    "homepage": "https://github.com/ArthurTaouil/javascript-learning#readme"
+}
